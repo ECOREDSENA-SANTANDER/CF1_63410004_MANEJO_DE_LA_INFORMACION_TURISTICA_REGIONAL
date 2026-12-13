@@ -253,174 +253,155 @@ export default {
     {
       referencia:
         'Carreño, M. A. (2022). Manual de urbanidad y buenas costumbres para uso de la juventud de ambos sexos. Centro Nacional del Libro. (Obra original publicada en 1853).',
-      link: '',
     },
     {
       referencia:
         'Centers for Disease Control and Prevention. (2023). Traveler advice. Travelers’ Health.',
-      link: '',
     },
     {
       referencia:
         'Centers for Disease Control and Prevention. (2025). Food and water precautions for travelers. En CDC Yellow Book 2026.',
-      link: '',
     },
     {
       referencia:
         'Centro Común de Investigación. (2025). A roadmap for science, technology and innovation for sustainable development. Oficina de Publicaciones de la Unión Europea.',
-      link: '',
     },
     {
       referencia:
         'Comunicaciones ProColombia. (2026). Colombia proyecta crecimiento aéreo internacional con nuevas rutas en 2026. ProColombia.',
-      link: '',
     },
     {
       referencia:
         'Congreso STEAM. (s. f.). ¿Qué es la metodología STEAM y para qué sirve?',
-      link: '',
     },
     {
       referencia:
         'El País. (2020). Los mejores destinos para nómadas digitales. El Viajero. Lonely Planet.',
-      link: '',
     },
     {
       referencia:
         'Fondo Nacional de Turismo [FONTUR]. (s. f.). Manual de buenas prácticas de turismo responsable. Ministerio de Comercio, Industria y Turismo.',
-      link: '',
     },
     {
       referencia:
         'Fondo Nacional de Turismo [FONTUR] & Ministerio de Comercio, Industria y Turismo. (2024). Resultados estudio de investigación de mercados sobre el turismo en Colombia: Encuesta turistas y hogares 2024.',
-      link: '',
+    },
+    {
+      referencia:
+        'Francés, A. (2003). Turismo: Competitividad y estrategia. Planes de desarrollo de destinos turísticos con el cuadro de mando integral. Ediciones IESA.',
     },
     {
       referencia:
         'George, R. (2025). Marketing tourism and hospitality: Concepts and cases (2.ª ed.). Springer.',
-      link: '',
+    },
+    {
+      referencia:
+        'Gurría Di-Bella, M. (2004). Introducción al turismo. Trillas.',
     },
     {
       referencia:
         'Horner, S., & Swarbrooke, J. (2021). Consumer behaviour in tourism (4.ª ed.). Routledge.',
-      link: '',
     },
     {
       referencia:
         'Kotler, P., Bowen, J. T., & Baloglu, S. (2021). Marketing for hospitality and tourism (8.ª ed.). Pearson.',
-      link: '',
     },
     {
       referencia:
         'Lemoine Quintero, F. Á., Caicedo Coello, E. A., Hernández Rodríguez, N. R., Montesdeoca Calderón, M. G., & Saltos Saltos, J. E. (2020). Gestión del comportamiento del consumidor turístico. 3Ciencias.',
-      link: '',
+    },
+    {
+      referencia:
+        'Matute Peña, M., Aguilar Macías, S., & Asanza Rubio, P. X. (2006). Aspectos sociopsicológicos del turismo. Eumed.net.',
     },
     {
       referencia:
         'Middleton, V., Fyall, A., Morgan, M., & Ranchhod, A. (2009). Marketing in travel and tourism (4.ª ed.). Butterworth-Heinemann.',
-      link: '',
     },
     {
       referencia:
         'Ministerio de Comercio, Industria y Turismo. (s. f.). NTS agencias de viajes: Normas técnicas sectoriales.',
-      link: '',
     },
     {
       referencia:
         'Ministerio de Salud y Protección Social. (2026). Esquemas de vacunación: viajeros. MinSalud.',
-      link: '',
     },
     {
       referencia:
         'Morillo Moreno, M. C. (2011). Turismo y producto turístico: evolución, conceptos, componentes y clasificación. Visión Gerencial, (1), 135–158.',
-      link: '',
+    },
+    {
+      referencia:
+        'Naciones Unidas & Organización Mundial del Turismo. (1994). Recomendaciones sobre estadísticas del turismo (Informes estadísticos, Serie M, n.º 83). Naciones Unidas.',
     },
     {
       referencia:
         'Nguyen, E. (2023). El nómada digital se ha convertido en un personaje emblemático de la era moderna del trabajo remoto. BBC News Mundo.',
-      link: '',
     },
     {
       referencia:
-        'OAG Aviation. (s. f.). Procolombia relies on OAG’s analyser platform to discover new markets and grow tourism.',
-      link: '',
+        "OAG Aviation. (s. f.). Procolombia relies on OAG's analyser platform to discover new markets and grow tourism.",
     },
     {
       referencia: 'ONU Turismo. (2024). Digital tools to revitalize tourism.',
-      link: '',
     },
     {
       referencia: 'ONU Turismo. (s. f.). Misión y principios.',
-      link: '',
     },
     {
       referencia:
         'ONU Turismo. (s. f.). Turismo accesible: publicaciones y guías.',
-      link: '',
     },
     {
       referencia:
         'Organización Mundial de la Salud [OMS]. (2020). Directrices sobre actividad física y hábitos sedentarios.',
-      link: '',
     },
     {
       referencia:
         'ProColombia. (2021). Estadísticas de llegada de visitantes residentes en Estados Unidos a Colombia.',
-      link: '',
     },
     {
       referencia:
         'ProColombia. (2022). Toolkit narrativas regionales de turismo. Colombia Travel.',
-      link: '',
     },
     {
       referencia:
         'ProColombia. (2021). El guía de turismo en la gestión de la experiencia del visitante [Video]. Colombia Travel.',
-      link: '',
     },
     {
       referencia:
         'ProColombia. (s. f.). Tendencias y recomendaciones del turista canadiense.',
-      link: '',
     },
     {
       referencia:
         'ProColombia. (s. f.). Salud y vacunas para viajar a Colombia. Colombia Travel.',
-      link: '',
     },
     {
       referencia:
         'ProColombia, & Destination Analyst. (s. f.). Estudio de segmentación del viajero estadounidense.',
-      link: '',
     },
     {
       referencia:
         'Quesada Castro, R. (2006). Elementos del turismo: teoría, clasificación y actividad. EUNED.',
-      link: '',
     },
     {
       referencia:
         'Reynolds, B. W. (2022). FlexJobs Digital Nomad Survey: Insights into the Remote Lifestyle. FlexJobs.',
-      link: '',
     },
     {
       referencia:
         'THiNK. (2024). Cómo hacer un buen storytelling: el arte de conectar con tu audiencia. Mérida Anáhuac.',
-      link: '',
     },
     {
       referencia:
         'UNESCO. (s. f.). Science, technology, engineering and mathematics (STEM).',
-      link: '',
     },
     {
       referencia: 'Workmotion. (s. f.). Best remote work cities.',
-      link: '',
     },
     {
       referencia:
         'Worldpackers. (s. f.). Empleos para trabajar y viajar como nómada digital.',
-      link: '',
     },
   ],
   creditos: [

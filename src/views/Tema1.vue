@@ -11,12 +11,10 @@
           :style="{'background-image': `url(${require('@/assets/curso/Tema1/img01.png')})`}"
         )
         .bloque-texto-g__texto.p-4
-          p.mb-0 Se da inicio con la comprensión del concepto de turismo, como base para interpretar las definiciones utilizadas en el sector. De manera general, el turismo se entiende como el conjunto de actividades que realizan las personas cuando se desplazan y permanecen temporalmente en lugares diferentes a su entorno habitual, por motivos como el descanso, los negocios u otras razones personales. Una de las definiciones más reconocidas fue planteada por la Organización Mundial del Turismo (OMT, 1991), la cual establece que estas actividades se desarrollan durante viajes y estancias inferiores a un año. Esta definición ha sido ampliada posteriormente por la misma organización, otorgándole un carácter más amplio y flexible acorde con las dinámicas actuales.
-
-
+          p.mb-0 Se da inicio con la comprensión del concepto de turismo, como base para interpretar las definiciones utilizadas en el sector. De manera general, el turismo se entiende como el conjunto de actividades que realizan las personas cuando se desplazan y permanecen temporalmente en lugares diferentes a su entorno habitual, por motivos como el descanso, los negocios u otras razones personales. Una de las definiciones más reconocidas fue formulada por la Organización Mundial del Turismo (1994), según la cual estas actividades se desarrollan durante viajes y estancias inferiores a un año. Esta definición ha sido ampliada posteriormente por la misma organización, otorgándole un carácter más amplio y flexible acorde con las dinámicas actuales. 
             br
             br
-            | Un aspecto fundamental del turismo es su carácter temporal, lo que implica que no se consideran turismo los desplazamientos con intención de residencia permanente ni los movimientos habituales. En este sentido, autores como Francés (2003) y Matute y Asanza (2006) coinciden en que el turismo supone una permanencia limitada con retorno al lugar de origen. Asimismo, se incluyen desplazamientos hacia segundas viviendas con fines recreativos, siempre que no exista intención de migrar definitivamente (Francés, 2003; Gurría, 2004).
+            | Un aspecto fundamental del turismo es su carácter temporal, lo que implica que no se consideran turismo los desplazamientos con intención de residencia permanente ni los movimientos habituales. En este sentido, autores como Francés (2003) y Matute Peña et al. (2006) coinciden en que el turismo supone una permanencia limitada con retorno al lugar de origen. Asimismo, se incluyen desplazamientos hacia segundas viviendas con fines recreativos, siempre que no exista intención de migrar definitivamente (Francés, 2003; Gurría Di-Bella, 2004). 
 
       .cajon.color-secundario.p-5.mb-4(data-aos="fade-left")
         p A partir de esta base, surge el concepto de visitante, del cual se derivan las categorías de turista y excursionista. Según la OMT (2006a), el turismo abarca todas las actividades realizadas por visitantes durante una estancia menor a doce meses. Un visitante es toda persona que se traslada a un lugar distinto de su residencia habitual (Gurría, 2004), lo que permite diferenciar dos grupos principales.
@@ -417,11 +415,12 @@
           :style="{'background-image': `url(${require('@/assets/curso/Tema1/img11.png')})`}"
         )
         .bloque-texto-g__texto.p-4
-          p.mb-0 En el sector turístico, no todos los clientes toman decisiones de la misma manera: algunos buscan generar confianza antes de comprar, otros priorizan la rapidez, mientras que hay quienes necesitan información detallada o una atención cercana y personalizada. Comprender estas diferencias permite mejorar los procesos de venta, orientar adecuadamente al viajero y diseñar experiencias más satisfactorias y acordes a sus expectativas.
+          p.mb-0 En el sector turístico, no todos los clientes toman decisiones de la misma manera: algunos buscan generar confianza antes de comprar, otros priorizan la rapidez, mientras que hay quienes necesitan información detallada o una atención cercana y personalizada. Comprender estas diferencias permite mejorar los procesos de venta, orientar adecuadamente al viajero y diseñar experiencias más satisfactorias y acordes a sus expectativas. 
+
 
             br
             br
-            | En el caso de Colombia, entidades como ProColombia (2022) y FONTUR (2024) han realizado estudios enfocados en el análisis de perfiles de turistas, tanto internacionales como nacionales. Estos estudios permiten identificar características, motivaciones y comportamientos de los viajeros que visitan el país o realizan turismo interno.
+            | En Colombia se han realizado estudios orientados al análisis de los perfiles de los turistas nacionales e internacionales (ProColombia, 2022; Fondo Nacional de Turismo [FONTUR] & Ministerio de Comercio, Industria y Turismo [MinCIT], 2024). Estos análisis permiten identificar las características, motivaciones y comportamientos de quienes visitan el país o realizan turismo interno.
 
       p Conocer estos perfiles resulta fundamental para los prestadores de servicios turísticos, ya que facilita adaptar la oferta, mejorar la comunicación y responder de manera más efectiva a las necesidades de los clientes. A continuación, se presentan algunos de los perfiles más relevantes que deben considerarse en la atención turística:
 

@@ -112,7 +112,7 @@
     #t_3_1.titulo-segundo.mb-5(data-aos="zoom-in-left")
       h2 3.1  Parámetros de manejo de imagen personal
 
-    p El aseo personal, como parte de la urbanidad, es fundamental en el turismo, ya que permite proyectar disciplina, respeto y buena educación (Carreño, 1885/2022). No solo implica mantener una adecuada higiene corporal y presentación, sino también refleja hábitos como el orden, la puntualidad y la responsabilidad en las actividades diarias.
+    p El aseo personal, como parte de la urbanidad, es fundamental en el turismo, ya que permite proyectar disciplina, respeto y buena educación (Carreño, 1853/2022). No solo implica mantener una adecuada higiene corporal y presentación, sino también refleja hábitos como el orden, la puntualidad y la responsabilidad en las actividades diarias.
     p Asimismo, el aseo va más allá de lo físico: incluye el comportamiento y la forma de relacionarse con los demás. Actuar con respeto, evitar actitudes o palabras que generen incomodidad y promover una convivencia armoniosa también hacen parte de una buena presentación personal. En este sentido, el cuidado personal no es solo una práctica individual, sino una forma de respeto hacia los demás que contribuye a generar entornos agradables y experiencias turísticas positivas.
 
     .cajon.color-primario.p-4.mb-4(data-aos='fade-right')
@@ -121,7 +121,7 @@
     AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos='fade-right')
       .row.justify-content-center.align-items-center(titulo="Aseo personal")
         .col-lg-5.mb-4.mb-md-0
-          p El aseo personal, como parte de la urbanidad, es fundamental en el turismo, ya que proyecta disciplina, respeto y buena educación (Carreño, 1885/2022). No solo implica higiene corporal y buena presentación, sino también hábitos como el orden, la puntualidad y la responsabilidad en las actividades diarias.
+          p El aseo personal, como parte de la urbanidad, es fundamental en el turismo, ya que proyecta disciplina, respeto y buena educación (Carreño, 1853/2022). No solo implica higiene corporal y buena presentación, sino también hábitos como el orden, la puntualidad y la responsabilidad en las actividades diarias.
         .col-lg-6.col-10.col-md-8
           figure
             img(src='@/assets/curso/Tema3/img06.png', alt='')
